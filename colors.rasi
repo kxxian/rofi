@@ -1,0 +1,11 @@
+* {
+    window-border: #278BD2;
+    background-primary: #012B36;
+
+    background-secondary: #063642;
+
+    text: #aaaaaa;
+    text-secondary: #ffffff;
+
+    error: #e0b4b4;
+}
